@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calendar</title>
+        <style>
+            body{
+                background: linear-gradient(135deg, #ff4f9a, #7c5cff);
+                height: 100vh;
+                display: center;
+            }
+            fieldset {
+                width: 300px;
+                margin: auto;
+                padding: 20px;
+                border: 3px solid #000;
+                border-radius: 10px;
+                font-weight: bold;
+                position: center;
+            }
+            legend {
+                font-weight: bold;
+                color: #000000;
+                font-size: larger;
+            }
+            input {
+                width: 100%;
+                padding: 5px;
+                margin-top: 5px;
+                background-color: rgb(195, 193, 190);
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <br/>
+            <h2 style="color:#000000 ; font-weight:bold; font-size: 50px;">...Calendar Input Form...</h2>
+        </center>
+        <form>
+            <fieldset>
+                <legend><h1>Calendar</h1></legend>
+                Date: <input type="date" name=""><br/><br/>
+                Time: <input type="time" id="time" name=""><br/><br/>
+                Month: <input type="month" id="month" name="month"><br/><br/>
+                Week: <input type="week" name=""><br/><br/>
+                Range: <input type="range" id="range" name=""><br/><br/>
+                <center>
+                    <div id="submit">
+                    <input type="submit" value="Submit" id="submit" style="color:aliceblue ; background-color:#080808; width:100px; height:40px; border-radius:20px; font-weight:bold; font-size: 15px; border:1px solid #fcfcfc">
+                    </div>
+                </center>
+            </fieldset>   
+        </form>
+    </body> 
+    </html>
